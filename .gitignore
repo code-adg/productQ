@@ -1,0 +1,41 @@
+## Build outputs
+bin/
+obj/
+
+## Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## ASP.NET Core
+## Keep appsettings.json, ignore environment-specific overrides
+appsettings.*.json
+!appsettings.json
+
+## Logs
+*.log
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+
+## Publish output
+**/publish/
+
+## Test results
+TestResults/
+
+## Optional local tooling (uncomment if you don't want to commit them)
+# *.http
+# postman/
